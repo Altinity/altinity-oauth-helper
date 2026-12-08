@@ -10,7 +10,7 @@
 #
 # alpine:3.24 is pinned (not "latest") to match this repo's existing
 # integration-runtime convention; see integration/clickhouse/README.md.
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk --no-cache add ca-certificates
 
