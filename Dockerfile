@@ -4,7 +4,7 @@
 # privileged container buildkit needs for cross-arch).
 # Pin to an Alpine minor release so a rebuild cannot silently switch major or
 # minor runtime bases. Publication scripts pull this exact tag per architecture.
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk --no-cache add ca-certificates
 
